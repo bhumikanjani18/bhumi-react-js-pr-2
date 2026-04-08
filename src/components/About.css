@@ -1,0 +1,16 @@
+.about .about-content p,
+.skills .skill-content p,
+.resume .resume-content p,
+.contact .contact-content p,
+.service .service-content p,
+.portfolio .portfolio-content p,
+.testimonial .testimonial-content p
+{
+    color: var(--default-color);
+}
+.about .about-content ul li span{
+    color: var(--default-color);
+}
+.about .about-content h4{
+    color: var(--heading-color);
+}

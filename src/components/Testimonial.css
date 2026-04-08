@@ -1,0 +1,29 @@
+.carousel-icon {
+    color: #d430777e;
+}
+
+.carousel-content {
+    color: #424242 !important;
+}
+
+.carousel-item h5 {
+    color: var(--heading-color);
+}
+.carousel-item h6{
+    font-size: 15px;
+}
+.carousel-item-content {
+    background: #d9d9d91f;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px !important;
+    height: 10px !important;
+    margin-bottom: 0 !important;
+    background-color: var(--accent-color) !important;
+    border-radius: 50%;
+}
+
+.carousel-indicators {
+    margin-bottom: 0 !important;
+}

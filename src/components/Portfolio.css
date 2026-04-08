@@ -1,0 +1,23 @@
+.img-details {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.329);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+}
+.img-details ul li:first-child span:first-child{
+    color: var(--heading-color);
+    font-weight: 600;
+    font-size: 18px;
+}
+.img-content:hover .img-details {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.img-content img{
+    padding: 1rem;
+}

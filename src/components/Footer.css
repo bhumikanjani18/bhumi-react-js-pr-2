@@ -1,0 +1,17 @@
+.footer h1{
+    color: var(--heading-color);
+}
+
+.footer-content p.fst-italic{
+    font-size: 14px;
+    color: var(--default-color);
+}
+.icon-bg{
+    background: var(--accent-color) !important;
+}
+.footer-content p:last-child span{
+    color: var(--accent-color);
+}
+.fs-sm{
+    font-size: 15px;
+}

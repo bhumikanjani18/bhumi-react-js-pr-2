@@ -1,0 +1,38 @@
+.contact-icon{
+    color: var(--accent-color);
+    font-size: 24px;
+    background: color-mix( var(--accent-color), transparent 92%);
+    padding: 5px 11px;
+    transition: all 0.3s ease;
+    border-radius: 50%;
+}
+.contact-details ul li:first-child{
+    font-size: 18px;
+}
+.contact-details ul li:last-child{
+    font-size: 14px;
+    color: var(--default-color);
+}
+.contact-details:hover .contact-icon{
+    background: var(--accent-color);
+    color: #fff;
+}
+.contact-content input,
+.contact-content textarea{
+    border: 1px solid #5a656e33 !important;
+    transition: all 0.2s ease;
+}
+.contact-content input:focus,
+.contact-content textarea:focus{ 
+    outline: 0 !important;   
+    border: 1px solid var(--accent-color) !important;
+
+}
+.contact-content input::placeholder,
+textarea::placeholder{
+    font-size: 13px;
+    color: #5a656e80;
+}
+.btn-bg{
+    background: var(--accent-color) !important;
+}
